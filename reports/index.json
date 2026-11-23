@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261122-210543-8fi9",
+      "title": "Lumpia Humner",
+      "commanders": [
+        "Lumpia Humner"
+      ],
+      "guild": {
+        "id": "1542485F-68C6-EC11-81A9-8FB5CFBE7766",
+        "name": "Rule Xero Gaming",
+        "tag": "RXG"
+      },
+      "dateStart": "2026-11-23T02:05:43.000Z",
+      "dateEnd": "2026-11-23T02:44:46.301Z",
+      "dateLabel": "11/22/2026, 9:05:43 PM - 11/22/2026, 9:44:46 PM",
+      "url": "https://AceRuleXero.github.io/RXG-Fight-Log-Reports/?report=20261122-210543-8fi9",
+      "publishedBy": "AceRuleXero",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 27,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 26,
+        "avgEnemySize": 43
+      }
+    },
+    {
       "id": "20261119-201501-5qff",
       "title": "Pretty Humner",
       "commanders": [
