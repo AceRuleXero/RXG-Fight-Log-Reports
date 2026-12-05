@@ -5,9 +5,38 @@
   "glassSurfaces": true,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.29.0"
   },
   "entries": [
+    {
+      "id": "20261204-210710-5zmh",
+      "title": "Legendarycharmander",
+      "commanders": [
+        "Legendarycharmander"
+      ],
+      "guild": {
+        "id": "1542485F-68C6-EC11-81A9-8FB5CFBE7766",
+        "name": "Rule Xero Gaming",
+        "tag": "RXG"
+      },
+      "dateStart": "2026-12-05T02:07:10.000Z",
+      "dateEnd": "2026-12-05T04:00:28.474Z",
+      "dateLabel": "12/4/2026, 9:07:10 PM - 12/4/2026, 11:00:28 PM",
+      "url": "https://AceRuleXero.github.io/RXG-Fight-Log-Reports/?report=20261204-210710-5zmh",
+      "publishedBy": "AceRuleXero",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 12,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 27,
+        "avgEnemySize": 76
+      }
+    },
     {
       "id": "20261122-210543-8fi9",
       "title": "Lumpia Humner",
